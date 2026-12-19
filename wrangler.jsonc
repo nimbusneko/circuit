@@ -1,0 +1,8 @@
+{
+  "name": "circuit",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public" },
+  "vars": { "CIRCUIT_WORKER": "1", "MONGODB_DB": "circuit" }
+}
