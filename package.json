@@ -3,6 +3,6 @@
 "description":"Interactive netting and dispute review simulations with a verified integer circulation solver.",
 "engines":{"node":"24.x"},"type":"commonjs",
 "scripts":{"start":"node local.js","build":"node --check public/round.js && node --check lib/round.js && node --check public/app.js && node --check api/circuit.js && node --check lib/engine.js && node --check lib/store.js","test":"node --test --test-force-exit test/*.test.js","test:browser":"node scripts/browser.js","format":"prettier --write public/round.js public/app.js public/styles.css api/*.js lib/*.js test/*.js scripts/*.js local.js"},
-"dependencies":{"mongodb":"^6.22.0"},
+"dependencies":{"mongodb":"^7.10.1"},
 "devDependencies":{"@playwright/test":"^1.66.0","prettier":"^3.10.3"}
 }
