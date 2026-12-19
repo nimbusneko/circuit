@@ -1,0 +1,4 @@
+* text=auto
+*.png binary
+*.js text eol=lf
+*.py text eol=lf

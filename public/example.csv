@@ -1,0 +1,6 @@
+debtor,creditor,amount,disputed
+A,B,125000.50,no
+B,C,100000,no
+C,A,100000,yes
+C,D,80000,no
+D,A,80000,yes

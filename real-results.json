@@ -1,0 +1,115 @@
+{
+  "source": "10.17632/28rbmvwsm9.1",
+  "records": 749952,
+  "tested": 469,
+  "years": {
+    "2012": {
+      "records": 339,
+      "face_cents": 6889196958,
+      "cycles": {
+        "3": 2,
+        "2": 3,
+        "overlapping": 0
+      }
+    },
+    "2013": {
+      "records": 540,
+      "face_cents": 11861722858,
+      "cycles": {
+        "3": 0,
+        "2": 3,
+        "overlapping": 0
+      }
+    },
+    "2014": {
+      "records": 666,
+      "face_cents": 19674580431,
+      "cycles": {
+        "3": 1,
+        "2": 4,
+        "overlapping": 0
+      }
+    },
+    "2015": {
+      "records": 1069,
+      "face_cents": 53801770548,
+      "cycles": {
+        "3": 0,
+        "2": 8,
+        "overlapping": 0
+      }
+    },
+    "2016": {
+      "records": 2078,
+      "face_cents": 67936749986,
+      "cycles": {
+        "3": 0,
+        "2": 19,
+        "overlapping": 0
+      }
+    },
+    "2017": {
+      "records": 4004,
+      "face_cents": 25727988366,
+      "cycles": {
+        "3": 0,
+        "2": 25,
+        "overlapping": 0
+      }
+    },
+    "2018": {
+      "records": 7798,
+      "face_cents": 46030007198,
+      "cycles": {
+        "3": 4,
+        "2": 25,
+        "overlapping": 0
+      }
+    },
+    "2019": {
+      "records": 70155,
+      "face_cents": 442369922745,
+      "cycles": {
+        "3": 25,
+        "2": 25,
+        "overlapping": 25
+      }
+    },
+    "2020": {
+      "records": 375386,
+      "face_cents": 1402047757074,
+      "cycles": {
+        "3": 25,
+        "2": 25,
+        "overlapping": 25
+      }
+    },
+    "2021": {
+      "records": 121844,
+      "face_cents": 1515316018161,
+      "cycles": {
+        "3": 25,
+        "2": 25,
+        "overlapping": 25
+      }
+    },
+    "2022": {
+      "records": 79471,
+      "face_cents": 4157636053220,
+      "cycles": {
+        "3": 25,
+        "2": 25,
+        "overlapping": 25
+      }
+    },
+    "2023": {
+      "records": 86602,
+      "face_cents": 2221209789405,
+      "cycles": {
+        "3": 25,
+        "2": 25,
+        "overlapping": 25
+      }
+    }
+  }
+}

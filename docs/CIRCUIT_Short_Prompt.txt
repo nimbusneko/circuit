@@ -1,0 +1,11 @@
+Build CIRCUIT, a working MongoDB guest web app. Help a supplier network choose which disputed invoices to review at month end. Simulation only, no payments. White, navy, cobalt, amber disputed arrows, no eyebrows. Responsive. Landing interactive AB100 BC100 CA100* resolves CA for ₹300000. Open workspace defaults to Shared Capacity, budget 1. Show clickable directed SVG, editable invoices, ranked plans, save/reopen, verification and Monthly clearing round.
+
+AB100 means A owes B ₹100000. * disputed. Run live tests showing actual vs expected maximum offsets in ₹1000 for budgets 0,1,2,3.
+Shared Capacity | AB100 BC100 CA100* CD80 DA80* => 0,320,380,380
+Interdependent Disputes | AB100 BC100* CA100* => 0,0,300,300
+Review Budget | AB50 BC50* CD50* DA50* EF40 FE40* => 0,80,80,200
+Industrial Cluster | AB500 BC400 CA300* CD100 DA100* => 0,900,1300,1300
+
+Server enumerates all review subsets up to budget including empty. Unreviewed disputes blocked. Maximize total offset via exact integer paise circulation within invoice capacities, equal in/out per firm. Cancel negative residual cycles (forward -1, reverse +1) to optimum. Ties fewer then alphabetical. Show DA beats CA 320 vs 300, together 380. Verify net positions unchanged.
+
+MongoDB stores private guest rounds with version checks, history and evidence. Use scoped $group for exposures and $graphLookup for eligible loops. Show both. At budget 2 flag AB credit note ₹5000 against ₹100000. Mark stale and block export. Reject keeps amount. Accept sets ₹95000. Recompute, compare revisions, offset falls ₹15000 to ₹365000, remaining ₹90000. Reject stale writes. Export current JSON inputs, revision, budget, allocations, balances and SHA256. Upload to verify by recomputing and comparing, distinguish historical from current. No fake results.

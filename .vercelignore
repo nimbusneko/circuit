@@ -1,0 +1,7 @@
+.github
+docs
+test
+scripts
+*.zip
+.data
+.env*
